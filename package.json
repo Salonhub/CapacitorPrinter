@@ -38,6 +38,7 @@
     "rollup": "^3.20.7"
   },
   "scripts": {
+    "prepublishOnly": "rollup -c",
     "build": "rollup -c",
     "dev": "rollup -c -w"
   },
