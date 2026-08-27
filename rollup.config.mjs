@@ -11,7 +11,8 @@ export default [
 			name: 'CapacitorPrinter',
 			file: 'dist/capacitor-printer.umd.js',
 			sourcemap: true,
-			format: 'umd'
+			format: 'umd',
+			exports: 'named'
 		},
 		plugins: [
 			resolve(),
