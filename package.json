@@ -1,0 +1,57 @@
+{
+  "name": "@salonhub/capacitor-printer",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Capacitor plugin for printing a PDF through the operating system's own print dialog",
+  "exports": {
+    ".": {
+      "import": "./dist/capacitor-printer.esm.js",
+      "require": "./dist/capacitor-printer.umd.js"
+    }
+  },
+  "module": "dist/capacitor-printer.esm.js",
+  "main": "dist/capacitor-printer.umd.js",
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "keywords": [
+    "capacitor",
+    "printer",
+    "print",
+    "pdf",
+    "airprint"
+  ],
+  "author": "Niels Leenheer",
+  "license": "MIT",
+  "peerDependencies": {
+    "@capacitor/core": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^24.1.0",
+    "@rollup/plugin-node-resolve": "^15.0.2",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^3.20.7"
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w"
+  },
+  "files": [
+    "dist",
+    "android",
+    "ios",
+    "SalonhubCapacitorPrinter.podspec",
+    "!android/build",
+    "!android/.gradle",
+    "!ios/build",
+    "!ios/Pods"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

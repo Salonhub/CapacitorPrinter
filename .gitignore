@@ -1,0 +1,12 @@
+/node_modules
+/dist
+.DS_Store
+
+# Android build artifacts
+android/build
+/android/.gradle
+*.iml
+
+# iOS build artifacts
+ios/build
+ios/Pods
